@@ -4,17 +4,17 @@
     "url": "https://fanfarenzug-nusplingen.de",
     "icon": "https://icons.duckduckgo.com/ip3/fanfarenzug-nusplingen.de.ico",
     "slug": "fanfarenzug-nusplingen",
-    "status": "down",
-    "uptime": "90.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.26%",
-    "uptimeYear": "90.19%",
-    "time": 1600,
-    "timeDay": 905,
-    "timeWeek": 1530,
-    "timeMonth": 1373,
-    "timeYear": 1600,
+    "status": "up",
+    "uptime": "89.98%",
+    "uptimeDay": "84.27%",
+    "uptimeWeek": "97.75%",
+    "uptimeMonth": "98.74%",
+    "uptimeYear": "89.98%",
+    "time": 1596,
+    "timeDay": 1101,
+    "timeWeek": 1501,
+    "timeMonth": 1371,
+    "timeYear": 1596,
     "dailyMinutesDown": {
       "2026-10-21": 213,
       "2026-11-04": 170,
@@ -27,7 +27,8 @@
       "2026-11-09": 1440,
       "2026-11-08": 73,
       "2026-11-30": 140,
-      "2026-11-29": 184
+      "2026-11-29": 184,
+      "2026-12-20": 227
     }
   },
   {
