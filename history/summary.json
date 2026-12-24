@@ -4,16 +4,16 @@
     "url": "https://fanfarenzug-nusplingen.de",
     "icon": "https://icons.duckduckgo.com/ip3/fanfarenzug-nusplingen.de.ico",
     "slug": "fanfarenzug-nusplingen",
-    "status": "up",
-    "uptime": "90.21%",
+    "status": "down",
+    "uptime": "90.27%",
     "uptimeDay": "81.59%",
     "uptimeWeek": "95.12%",
     "uptimeMonth": "98.14%",
-    "uptimeYear": "90.21%",
+    "uptimeYear": "90.27%",
     "time": 1558,
     "timeDay": 1081,
     "timeWeek": 1093,
-    "timeMonth": 1361,
+    "timeMonth": 1366,
     "timeYear": 1558,
     "dailyMinutesDown": {
       "2026-10-21": 213,
@@ -29,7 +29,8 @@
       "2026-11-30": 140,
       "2026-11-29": 184,
       "2026-12-20": 227,
-      "2026-12-23": 265
+      "2026-12-23": 265,
+      "2026-12-24": 0
     }
   },
   {
@@ -38,11 +39,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/tsv-nusplingen.de.ico",
     "slug": "tsv-nusplingen",
     "status": "up",
-    "uptime": "98.46%",
+    "uptime": "98.47%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.11%",
     "uptimeMonth": "99.80%",
-    "uptimeYear": "98.46%",
+    "uptimeYear": "98.47%",
     "time": 905,
     "timeDay": 971,
     "timeWeek": 938,
@@ -68,7 +69,7 @@
     "time": 1023,
     "timeDay": 1612,
     "timeWeek": 1257,
-    "timeMonth": 1054,
+    "timeMonth": 1057,
     "timeYear": 1023,
     "dailyMinutesDown": {}
   }
